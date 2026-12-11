@@ -25,6 +25,7 @@
 
 ## 🎉 News
 
+- **[2026-12-11]** 🚀 The technical report for **[DModel](https://arxiv.org/pdf/2612.15224)** (*Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training*), the distributed training framework that powered the pre-training of **Nex N3-266B-Base**, is now live!
 - **[2026-12-08]** 🎉 We officially open-source the **Nex N3-266B-Base** release suite (266B total / 13B active MoE, native 1M context):
   - **Two Base Checkpoints**: Post-annealing [**Nex N3-266B-Base**](https://huggingface.co/nex-agi/Nex-N3-266B-Base) (15.8T tokens) for direct post-training & evaluation, and pre-annealing constant-LR [**Nex N3-266B-Phase3**](https://huggingface.co/nex-agi/Nex-N3-266B-Phase3) (15.4T tokens) for large-scale continued pre-training;
   - **500B+ Verified Pre-training Data**: [**Nex N3-266B-Base Pretrain Data**](https://huggingface.co/datasets/nex-agi/Nex-N3-266B-Base-PretrainData) (~513.9B tokens across 12 verified Parquet subsets + 46.25M-file GitHub Code Repo List), accompanied by end-to-end L0 → L5 processing traces from raw corpus to training-ready data ([**L0 → L5 Data Evolution Explorer**](https://huggingface.co/spaces/nex-agi/Nex-N3-266B-Base-PretrainData));
