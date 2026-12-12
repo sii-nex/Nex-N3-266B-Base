@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-nex-n3"
+version = "0.1.0"
+description = "vLLM plugin for Nex-N3 models"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = "Apache-2.0"
+dependencies = ["vllm>=0.34.0"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0,<10", "ruff>=0.12,<1"]
+
+[project.entry-points."vllm.general_plugins"]
+nex_n3 = "vllm_nex_n3:register"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vllm_nex_n3*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["vllm_nex_n3"]
+section-order = [
+    "future",
+    "standard-library",
+    "third-party",
+    "vllm",
+    "first-party",
+    "local-folder",
+]
+
+[tool.ruff.lint.isort.sections]
+vllm = ["vllm"]
