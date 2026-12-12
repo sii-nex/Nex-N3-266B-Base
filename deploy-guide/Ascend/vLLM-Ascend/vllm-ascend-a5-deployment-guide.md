@@ -11,7 +11,7 @@
 ### 软件栈
 | 组件 | 版本 |
 |---|---|
-| vLLM-Ascend | v0.34.0rc1-a5 （nex n3 适配）|
+| vLLM-Ascend | v0.34.0rc1 （nex n3 适配）|
 | CANN | 9.3.0 | 
 
 ---

@@ -13,7 +13,6 @@
 |---|---|
 | vLLM-Ascend | v0.34.0rc1 （NEX 3.0 适配）| 
 | CANN | 9.3.0 | 
-| 驱动 | 25.0.rc1.1 | 
 
 ---
 
@@ -28,8 +27,6 @@ modelscope download --model joiin0392/Nex-N3-266B-Base-w8a8 --local_dir /home/ne
 ---
 
 ## 3. BF16 模型部署
-
-容器内执行（已验证通过，health 200 + 推理正常）：
 
 ```bash
 export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
@@ -60,8 +57,6 @@ vllm serve /home/nex_home/models/Nex-N3-266B-Base \
 ---
 
 ## 4. W8A8 模型部署
-
-容器内执行（已验证通过，health 200 + 推理正常）：
 
 ```bash
 export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
