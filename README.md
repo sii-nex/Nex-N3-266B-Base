@@ -9,7 +9,7 @@
 *Shanghai Innovation Institute (SII)*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nex--N3--266B--Base-181717?logo=github)](https://github.com/sii-nex/Nex-N3-266B-Base)
-[![Tech Report](https://img.shields.io/badge/Tech%20Report-PDF-B31B1B?logo=readthedocs&logoColor=white)](https://github.com/sii-nex/Nex-N3-266B-Base/tree/main/report.pdf)
+[![Tech Report](https://img.shields.io/badge/Tech%20Report-PDF-B31B1B?logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2612.19608)
 [![Base Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Nex%20N3--266B--Base-FFD21E?labelColor=1F2937)](https://huggingface.co/nex-agi/Nex-N3-266B-Base)
 [![Phase3 Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-Nex%20N3--266B--Phase3-FFD21E?labelColor=1F2937)](https://huggingface.co/nex-agi/Nex-N3-266B-Phase3)
 <br>
